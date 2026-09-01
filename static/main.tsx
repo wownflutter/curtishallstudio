@@ -6,6 +6,7 @@ import LargeArtwork from '../app/large-artwork/page';
 import PsychologicalPortraits from '../app/psychological-portraits/page';
 import SmallerWorks from '../app/smaller-works/page';
 import '../app/globals.css';
+import '../app/scrollbars.css';
 
 const route = window.location.pathname.replace(/\/$/, '') || '/';
 const routes: Record<string, React.ReactNode> = {
