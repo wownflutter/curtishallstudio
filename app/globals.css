@@ -2,14 +2,14 @@
 @media(max-width:1100px){.site-header{padding-inline:22px}.site-nav a{padding-inline:11px;font-size:12px}.artwork-list{width:90%}}
 @media(max-width:800px){.site-header{min-height:58px}.menu-button{display:grid;place-items:center}.site-nav{display:none;position:absolute;top:58px;left:0;right:0;flex-direction:column;background:#fff;border-top:1px solid #eee;box-shadow:0 10px 25px rgb(0 0 0/10%)}.site-nav.open{display:flex}.site-nav a{min-height:48px;padding:0 22px;font-size:13px;border-bottom:1px solid #eee}.home-page{background-attachment:scroll}.home-caption{display:none}.artwork-list{width:90%;padding-top:25px}.artwork h2{font-size:17px;font-weight:400}.lightbox{padding:55px 8px 58px}.lightbox button{width:42px;height:42px;background:rgb(0 0 0/42%)}.lightbox-prev{left:8px}.lightbox-next{right:8px}}
 @media(max-width:480px){.home-page{position:relative;overflow:hidden;background:#b4b09f}
-.home-page::before{content:'';position:absolute;inset:0;z-index:0;background:url('/art/tasman-for-home-mobile-740x1000.jpg') 50% 0/cover no-repeat;transform-origin:30% 35%;animation:painting-drift 28s ease-in-out infinite alternate}
+.home-page::before{content:'';position:absolute;inset:0;z-index:0;background:url('/art/tasman-for-home-mobile-740x1000.jpg') 50% 0/cover no-repeat;transform-origin:50% 0;animation:painting-drift 24s ease-in-out infinite alternate}
 .home-page::after{content:'';position:absolute;inset:auto 0 0 0;z-index:1;height:38%;pointer-events:none;background:linear-gradient(180deg,transparent,rgb(10 8 14/72%))}
 .home-page>.site-header{position:sticky}
 .home-page .home-caption{display:block;position:absolute;z-index:2;left:0;right:0;bottom:0;width:auto;padding:0 24px max(30px,env(safe-area-inset-bottom));background:none;font-size:15px;line-height:1.4;text-shadow:0 1px 10px rgb(0 0 0/45%)}
 .home-page .home-caption p{margin:0}
 .home-page .home-caption p:first-child{font-size:21px;font-weight:400;line-height:1.25;margin-bottom:10px}
 .home-page .home-caption p:last-child{font-size:13px;opacity:.85}
-@keyframes painting-drift{from{transform:scale(1) translate3d(0,0,0)}to{transform:scale(1.14) translate3d(-3%,-2%,0)}}
+@keyframes painting-drift{from{transform:scale(1.12) translate3d(0,0,0)}to{transform:scale(1.12) translate3d(0,-10%,0)}}
 @media(prefers-reduced-motion:reduce){.home-page::before{animation:none}}.text-page{width:calc(100% - 38px);padding-top:36px}}
 
 /* Immersive artwork viewer prototype */
