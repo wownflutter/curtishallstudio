@@ -5,28 +5,34 @@
 @media(max-width:480px){.home-page{position:relative;overflow:hidden;background:#b4b09f}
 /* Phone hero: layered scene so the two viewers can move independently of the painting */
 .home-scene{display:block;position:absolute;inset:0;z-index:0;overflow:hidden;container-type:size}
-.scene-frame{position:absolute;left:50%;top:52%;width:max(100cqw,calc(100cqh*.49608));aspect-ratio:950/1915;transform:translate(-50%,-52%)}
-.scene-zoom{position:absolute;inset:0;transform-origin:50% 52%;animation:painting-drift 22s ease-in-out infinite alternate}
+.scene-frame{position:absolute;left:50%;top:43%;width:max(100cqw,calc(100cqh*.5));aspect-ratio:950/1900;transform:translate(-50%,-43%)}
+.scene-zoom{position:absolute;inset:0;transform-origin:50% 43%;animation:painting-drift 22s ease-in-out infinite alternate}
 .scene-plate{position:absolute;inset:0;width:100%;height:100%;display:block}
 .scene-person{position:absolute;display:block;max-width:none;will-change:transform}
-.scene-woman{left:3.789%;top:46.475%;width:35.684%;height:31.593%;transform-origin:62% 96%;animation:talk-woman 13s ease-in-out infinite}
-.scene-man{left:34.737%;top:43.969%;width:37.158%;height:39.843%;transform-origin:50% 98%;animation:talk-man 13s ease-in-out infinite}
+.scene-visitor{position:absolute;left:71.053%;top:36.316%;width:37.895%;height:33.474%;animation:visitor-in 9s cubic-bezier(.3,.55,.35,1) 4s both}
+.scene-visitor-gait{position:absolute;inset:0;animation:visitor-gait 9s linear 4s 1 both}
+.scene-visitor-gait img{display:block;width:100%;height:100%;max-width:none;transform-origin:50% 95%;animation:visitor-look 14s ease-in-out 12.6s 1 both}
+@keyframes visitor-in{from{transform:translateX(105%)}to{transform:translateX(0)}}
+@keyframes visitor-gait{0%{transform:translateY(0)}5.1%{transform:translateY(-2.6px)}10.2%{transform:translateY(0)}15.3%{transform:translateY(-2.3px)}20.4%{transform:translateY(0)}25.6%{transform:translateY(-2.1px)}30.7%{transform:translateY(0)}35.8%{transform:translateY(-1.8px)}40.9%{transform:translateY(0)}46.0%{transform:translateY(-1.6px)}51.1%{transform:translateY(0)}56.2%{transform:translateY(-1.3px)}61.3%{transform:translateY(0)}66.4%{transform:translateY(-1.0px)}71.6%{transform:translateY(0)}76.7%{transform:translateY(-0.8px)}81.8%{transform:translateY(0)}86.9%{transform:translateY(-0.5px)}92.0%{transform:translateY(0)}100%{transform:translateY(0)}}
+@keyframes visitor-look{0%{transform:rotate(0) translate(0,0)}10%{transform:rotate(6deg) translate(0,0)}20%{transform:rotate(6deg) translate(0,0)}25%{transform:rotate(7deg) translate(0,2.6px)}30%{transform:rotate(6.1deg) translate(0,0)}35%{transform:rotate(6.7deg) translate(0,1.6px)}40%{transform:rotate(6deg) translate(0,0)}68%{transform:rotate(6deg) translate(0,0)}73%{transform:rotate(2.2deg) translate(-1px,0)}80%{transform:rotate(2.2deg) translate(-1px,0)}86%{transform:rotate(6deg) translate(0,0)}100%{transform:rotate(6deg) translate(0,0)}}
+.scene-woman{left:3.789%;top:37.368%;width:35.684%;height:31.842%;transform-origin:62% 96%;animation:talk-woman 10s ease-in-out infinite}
+.scene-man{left:34.737%;top:34.842%;width:37.158%;height:40.158%;transform-origin:50% 98%;animation:talk-man 10s ease-in-out infinite}
 /* They take turns: she leans in and nods while explaining, he turns toward her and nods back. */
-@keyframes talk-woman{0%,100%{transform:rotate(0) translateY(0)}12%{transform:rotate(.7deg) translateY(0)}16%{transform:rotate(.7deg) translateY(1.6px)}20%{transform:rotate(.7deg) translateY(0)}24%{transform:rotate(.9deg) translateY(1.2px)}28%{transform:rotate(.8deg) translateY(0)}45%{transform:rotate(.2deg) translateY(0)}62%{transform:rotate(-.35deg) translateY(0)}78%{transform:rotate(.15deg) translateY(1px)}84%{transform:rotate(.15deg) translateY(0)}}
-@keyframes talk-man{0%,100%{transform:rotate(0) translate(0,0)}14%{transform:rotate(.1deg) translate(0,0)}34%{transform:rotate(-.55deg) translate(-.8px,0)}40%{transform:rotate(-.55deg) translate(-.8px,1.5px)}45%{transform:rotate(-.55deg) translate(-.8px,0)}50%{transform:rotate(-.6deg) translate(-.8px,1.2px)}55%{transform:rotate(-.5deg) translate(-.8px,0)}70%{transform:rotate(-.9deg) translate(-1.2px,0)}78%{transform:rotate(-.3deg) translate(-.4px,0)}90%{transform:rotate(.15deg) translate(0,0)}}
+@keyframes talk-woman{0%,100%{transform:translate(0,0) rotate(0)}10%{transform:translate(.5px,0) rotate(1.4deg)}14%{transform:translate(.5px,3px) rotate(1.4deg)}18%{transform:translate(.5px,.5px) rotate(1.4deg)}22%{transform:translate(.8px,2.6px) rotate(1.9deg)}26%{transform:translate(.6px,0) rotate(1.6deg)}38%{transform:translate(.2px,0) rotate(.6deg)}50%{transform:translate(-.6px,0) rotate(-.8deg)}58%{transform:translate(-.6px,2.5px) rotate(-.8deg)}63%{transform:translate(-.6px,0) rotate(-.8deg)}75%{transform:translate(.3px,0) rotate(.9deg)}80%{transform:translate(.3px,3px) rotate(.9deg)}85%{transform:translate(.4px,0) rotate(1.1deg)}}
+@keyframes talk-man{0%,100%{transform:translate(0,0) rotate(0)}18%{transform:translate(0,0) rotate(-.2deg)}30%{transform:translate(-1.6px,0) rotate(-1.6deg)}35%{transform:translate(-1.6px,3px) rotate(-1.6deg)}39%{transform:translate(-1.6px,.5px) rotate(-1.6deg)}43%{transform:translate(-1.6px,2.8px) rotate(-1.6deg)}47%{transform:translate(-1.6px,0) rotate(-1.7deg)}58%{transform:translate(-2.2px,0) rotate(-2deg)}66%{transform:translate(-1.2px,2.5px) rotate(-1.2deg)}70%{transform:translate(-1.2px,0) rotate(-1.2deg)}85%{transform:translate(0,0) rotate(.4deg)}92%{transform:translate(0,2px) rotate(.4deg)}96%{transform:translate(0,0) rotate(.2deg)}}
 .home-page::after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:
-radial-gradient(ellipse 62% 13% at 50% 28%,rgb(255 232 188/30%),transparent 72%),
-radial-gradient(ellipse 84% 27% at 50% 52%,rgb(255 226 170/24%),transparent 70%),
-radial-gradient(ellipse 120% 70% at 50% 52%,transparent 38%,rgb(24 17 12/38%) 78%,rgb(14 10 8/68%) 100%);animation:gallery-light 9s ease-in-out infinite alternate}
+radial-gradient(ellipse 62% 12% at 50% 20%,rgb(255 232 188/30%),transparent 72%),
+radial-gradient(ellipse 84% 27% at 50% 43%,rgb(255 226 170/24%),transparent 70%),
+radial-gradient(ellipse 120% 70% at 50% 43%,transparent 38%,rgb(24 17 12/38%) 78%,rgb(14 10 8/68%) 100%);animation:gallery-light 9s ease-in-out infinite alternate}
 @keyframes gallery-light{from{opacity:.82}to{opacity:1}}
 .home-page>.site-header{position:sticky}
-.home-page .home-caption{display:block;position:absolute;z-index:2;left:0;right:0;top:58px;bottom:0;width:auto;padding:30px 26px 0;color:#2c2a26;background:none;font-size:15px;line-height:1.45;pointer-events:none}
+.home-page .home-caption{display:block;position:absolute;z-index:2;left:0;right:0;top:58px;bottom:0;width:auto;padding:18px 24px 0;color:#2c2a26;background:none;font-size:15px;line-height:1.45;pointer-events:none}
 .home-page .home-caption a{pointer-events:auto}
 .home-page .home-caption p{margin:0}
-.home-page .home-caption p:first-child{font-size:22px;font-weight:400;line-height:1.25;margin-bottom:12px}
+.home-page .home-caption p:first-child{font-size:19px;font-weight:400;line-height:1.25;margin-bottom:12px}
 .home-page .home-caption p:last-child{position:absolute;left:26px;right:26px;bottom:max(26px,env(safe-area-inset-bottom));max-width:290px;padding:11px 14px 12px;font-size:11.5px;line-height:1.5;letter-spacing:.02em;color:#ece6da;background:rgb(18 14 10/58%);border:1px solid rgb(255 255 255/20%);box-shadow:0 6px 18px rgb(0 0 0/35%);pointer-events:auto}
 @keyframes painting-drift{from{transform:scale(1)}to{transform:scale(1.1)}}
-@media(prefers-reduced-motion:reduce){.scene-zoom,.scene-person,.home-page::after{animation:none}}.text-page{width:calc(100% - 38px);padding-top:36px}}
+@media(prefers-reduced-motion:reduce){.scene-zoom,.scene-person,.scene-visitor,.scene-visitor-gait,.scene-visitor-gait img,.home-page::after{animation:none}}.text-page{width:calc(100% - 38px);padding-top:36px}}
 
 /* Immersive artwork viewer prototype */
 .artwork-open{position:relative;overflow:hidden;cursor:pointer}.artwork-open>img{transition:transform .7s cubic-bezier(.2,.75,.25,1)}.artwork-open:hover>img{transform:scale(1.012)}.enter-work{position:absolute;right:18px;bottom:18px;padding:10px 13px;color:#fff;background:rgb(0 0 0/58%);font-size:11px;font-weight:500;letter-spacing:.14em;opacity:0;transform:translateY(5px);transition:.25s ease}.artwork-open:hover .enter-work{opacity:1;transform:none}
